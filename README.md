@@ -1,49 +1,21 @@
-# Free Fire Guide – Quick Strategy Reference
+# Free Fire: índice de guias em português
 
-A curated, community-driven reference for **Free Fire** (Garena) — sensitivities, loadouts, character skills, and ranked tips.
+Lista de guias de Free Fire publicados no [Free Fire Guide](https://freefireguide.com/), um site de fãs em português do Brasil.
 
-> **Target audience:** Players looking to improve their game, from beginner to ranked master.
+## Para começar
+- [Dicas Essenciais para Iniciantes no Free Fire](https://freefireguide.com/dicas-para-iniciantes/)
+- [Como Melhorar a Mira no Free Fire](https://freefireguide.com/como-melhorar-a-mira-no-free-fire/)
+- [Como Usar a Parede de Gelo no Free Fire](https://freefireguide.com/como-usar-parede-de-gelo/)
 
-## 🔫 Best Loadouts by Mode
+## Armas e personagens
+- [Guia Completo de Armas no Free Fire](https://freefireguide.com/guia-completo-de-armas/)
+- [Guia Completo de Personagens Free Fire](https://freefireguide.com/guia-completo-de-personagens/)
+- [Como Usar a Habilidade do Alok](https://freefireguide.com/como-usar-habilidade-alok/)
+- [Como Usar Chrono](https://freefireguide.com/como-usar-crono/)
 
-| Mode | Best Weapons | Attachments |
-|------|-------------|-------------|
-| BR Solo | M1014 + MP40 | Compensator, Vertical Grip |
-| CS Ranked | SCAR + M1887 | Flash Hider, Extended Mag |
-| Clash Squad | UMP + XM8 | Red Dot, Stock |
-
-## ⚙️ Recommended Sensitivity (2024/2025)
-
-- **General:** 95–100
-- **Red Dot:** 90–95
-- **2x Scope:** 85–90
-- **4x Scope:** 80–85
-- **Sniper Scope:** 70–75
-- **Free Look:** 50–55
-
-## 🎯 Character Skills & Best Combos
-
-| Character | Skill | Best For |
-|-----------|-------|----------|
-| Alok | Drop Speed + HP | Rush / Aggressive |
-| Kelly | Sprint Speed | Rotation / Flanking |
-| Hayato | Armor Penetration | Long-range duels |
-| Chrono | Time-manipulation shield | Solo ranked |
-
-## 🏆 Tips for Reaching Master Rank
-
-1. **Land on high-loot areas** (Clock Tower, Peak, Mill) for better gear
-2. **Always carry a Glider** for quick escapes
-3. **Practice recoil control** in Training Mode before ranked
-4. **Use cover** — never stand in the open during a fight
-5. **Rotate early** — don't be the last one in the zone
-
-## 📖 Full Guides
-
-For in-depth walkthroughs, character comparisons, and weekly tier lists, see:
-
-👉 **[Free Fire Guide – Complete Strategy Hub](https://freefireguide.com/)**
+## Ranqueada
+- [Guia para Alcançar a Patente Mestre](https://freefireguide.com/como-subir-patente-mestre/)
 
 ---
 
-*This is a community resource. Not affiliated with Garena. All game content belongs to the respective owners.*
+Projeto de fãs, sem vínculo com a Garena. Free Fire e seus conteúdos pertencem aos respectivos donos.
